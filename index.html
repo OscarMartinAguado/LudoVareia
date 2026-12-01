@@ -23,7 +23,7 @@
 
     <meta
       name="keywords"
-      content="ciudad romana vareia, historia romana, hallazgos arqueológicos, vida cotidiana romana, cerámica romana, arquitectura romana, galería imágenes, actividades romanas"
+      content="ciudad romana vareia, historia romana, hallazgos arqueológicos, vida cotidiana romana, cerámica romana, arquitectura romana, galería imágenes"
     />
 
     <!--Open Graph-->
@@ -165,7 +165,6 @@
           aria-controls="donate-popup"
         >
           <span>Donación de prueba</span>
-          <span aria-hidden="true">→</span>
         </button>
       </div>
     </header>
@@ -191,7 +190,6 @@
 
           <a href="html/galeria.html" class="navbar__link"> Galería </a>
 
-          <a href="html/actividades.html" class="navbar__link"> Actividades </a>
         </div>
       </div>
     </nav>
@@ -265,7 +263,6 @@
                 conquista romana.
               </p>
 
-              <span class="feature-card__arrow" aria-hidden="true"> → </span>
             </a>
 
             <!-- HALLAZGOS -->
@@ -294,7 +291,6 @@
                 era la vida cotidiana.
               </p>
 
-              <span class="feature-card__arrow" aria-hidden="true"> → </span>
             </a>
           </div>
         </div>
@@ -311,11 +307,11 @@
             </h2>
 
             <a href="html/galeria.html" class="gallery-all">
-              ← Ver todas las imágenes
+              Ver todas las imágenes
             </a>
           </div>
 
-          <div class="gallery">
+          <div class="gallery gallery--spotlight">
             <!-- ANTERIOR -->
 
             <button
@@ -334,7 +330,7 @@
               aria-label="Galería de imágenes destacadas de Vareia"
               aria-roledescription="carrusel"
             >
-              <a href="html/galeria.html?imagen=0" class="gallery__item">
+              <a href="html/galeria.html" class="gallery__item">
                 <img
                   src="img/galeria/galeria-mosaico.png"
                   alt="Mosaico romano de Vareia"
@@ -345,7 +341,7 @@
                 />
               </a>
 
-              <a href="html/galeria.html?imagen=1" class="gallery__item">
+              <a href="html/galeria.html" class="gallery__item">
                 <img
                   src="img/galeria/galeria-ciudad.png"
                   alt="Reconstrucción de la ciudad romana de Vareia"
@@ -356,7 +352,7 @@
                 />
               </a>
 
-              <a href="html/galeria.html?imagen=2" class="gallery__item">
+              <a href="html/galeria.html" class="gallery__item">
                 <img
                   src="img/galeria/galeria-ceramica.png"
                   alt="Pieza de cerámica arqueológica"
@@ -367,7 +363,7 @@
                 />
               </a>
 
-              <a href="html/galeria.html?imagen=3" class="gallery__item">
+              <a href="html/galeria.html" class="gallery__item">
                 <img
                   src="img/galeria/galeria-paisaje-home.jpg"
                   alt="Paisaje del entorno arqueológico de Vareia"
@@ -392,7 +388,7 @@
 
           <!-- INDICADORES -->
 
-          <div class="gallery-dots">
+          <div class="gallery-dots" role="group" aria-label="Elegir imagen destacada">
             <button
               type="button"
               class="gallery-dot is-active"
@@ -420,6 +416,7 @@
               aria-label="Mostrar imagen 4"
               aria-current="false"
             ></button>
+
           </div>
         </div>
       </section>
@@ -535,7 +532,6 @@
 
         <button type="submit" class="donate-submit">
           Finalizar demostración
-          <span aria-hidden="true">→</span>
         </button>
 
         <p class="donate-popup__note">No se realizará ningún cobro.</p>
